@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack project zip
-        run: unzip -o stormchaser-forge-1.20.1.zip
+        run: unzip -o "*.zip"
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
